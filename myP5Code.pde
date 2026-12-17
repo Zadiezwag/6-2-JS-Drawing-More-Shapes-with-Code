@@ -17,11 +17,13 @@ void draw(){
   ellipse(200, 200, 100, 94); //middle
   ellipse(200, 125, 75, 70); //head
 
-   //Eyes
+  //Eyes
   ellipse(182,120,10,10);
   ellipse(216,120,10,10);
   
-  line(130,120,150,210)
+  line(130,186,150,210); //start point is the first number
+  line(269,178,251,206);
+  line(180,114)
 }
 
 //🟡Extra FUN Features Ms. Hall Added
