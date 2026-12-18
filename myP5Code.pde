@@ -7,7 +7,7 @@ void setup() {
 
 //🟢Draw Procedure - Runs on Repeat
 void draw(){
-  fill(255,255,255);
+  fill(255,255,255,);
   strokeWeight(3);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
@@ -17,13 +17,16 @@ void draw(){
   ellipse(200, 200, 100, 94); //middle
   ellipse(200, 125, 75, 70); //head
 
-  //Eyes
+  //Face
   ellipse(182,120,10,10);
   ellipse(216,120,10,10);
+  noFill();
+  arc(198,139,15,10,radians(180),radians(360))
   
-  line(130,186,150,210); //start point is the first number
-  line(269,178,251,206);
-  line(180,114)
+  line(130,186,150,210); //start point is the first two numbers
+  line(269,178,251,206); 
+  line(110,212,181,120); //evil stick
+
 }
 
 //🟡Extra FUN Features Ms. Hall Added
